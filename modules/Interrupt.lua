@@ -45,9 +45,9 @@ function Interrupt:OnInitialize()
 	Quartz3:RegisterModuleOptions(MODNAME, getOptions, L["Interrupt"])
 end
 
-function Interrupt:OnEnable()
-	self:RegisterEvent("COMBAT_LOG_EVENT_UNFILTERED")
-end
+-- function Interrupt:OnEnable()
+-- 	self:RegisterEvent("COMBAT_LOG_EVENT_UNFILTERED")
+-- end
 
 function Interrupt:ApplySettings()
 	db = self.db.profile
